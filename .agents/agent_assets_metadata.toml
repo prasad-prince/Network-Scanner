@@ -1,0 +1,8 @@
+uploads = []
+outputs = []
+
+[[generated]]
+id = "3D0_OVMTIHSoGriatsh43"
+uri = "file://artifacts/network-scanner/assets/images/icon.png"
+type = "image"
+title = "network scanner app icon"
